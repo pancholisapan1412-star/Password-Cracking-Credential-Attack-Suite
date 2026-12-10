@@ -21,6 +21,13 @@ from modules.database import (
     get_history,
     get_dashboard_stats
 )
+from modules import database
+
+print("DATABASE MODULE:", database.__file__)
+print("DATABASE PATH:", database.DATABASE_PATH)
+print("DATABASE INITIALIZATION: STARTED")
+database.initialize_db()
+print("DATABASE INITIALIZATION: COMPLETED")
 
 app = Flask(__name__)
 
